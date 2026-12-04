@@ -1,0 +1,20 @@
+{
+  "name": "Cristhian Bautista",
+  "short_name": "Contabilidad",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0e2038",
+  "theme_color": "#0e2038",
+  "icons": [
+    {
+      "src": "money.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "money.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
